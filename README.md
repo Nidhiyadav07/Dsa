@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0393-utf-8-validation](https://github.com/Nidhiyadav07/Dsa/tree/master/0393-utf-8-validation) |
 | [0416-partition-equal-subset-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0416-partition-equal-subset-sum) |
 | [0485-max-consecutive-ones](https://github.com/Nidhiyadav07/Dsa/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Nidhiyadav07/Dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nidhiyadav07/Dsa/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/Nidhiyadav07/Dsa/tree/master/0518-coin-change-ii) |
@@ -560,6 +561,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Nidhiyadav07/Dsa/tree/master/0338-counting-bits) |
 | [0368-largest-divisible-subset](https://github.com/Nidhiyadav07/Dsa/tree/master/0368-largest-divisible-subset) |
 | [0416-partition-equal-subset-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Nidhiyadav07/Dsa/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/Nidhiyadav07/Dsa/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Nidhiyadav07/Dsa/tree/master/0518-coin-change-ii) |
@@ -607,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/Nidhiyadav07/Dsa/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/Nidhiyadav07/Dsa/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/Nidhiyadav07/Dsa/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0494-target-sum) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nidhiyadav07/Dsa/tree/master/0797-all-paths-from-source-to-target) |
 ## Algorithm X
 |  |
@@ -744,11 +747,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/Nidhiyadav07/Dsa/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Nidhiyadav07/Dsa/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Nidhiyadav07/Dsa/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
